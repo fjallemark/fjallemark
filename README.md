@@ -28,7 +28,7 @@ I have worked with software and databases for public transportation, so transpor
 ### Projects
 :white_check_mark: in production or deployed to [NuGet](https://www.nuget.org/packages?q=Tellurian), :eight_spoked_asterisk: priority project, :construction: under evaulation/redesign.
 #### Model railway apps
-- :eight_spoked_asterisk: Currently developing a standalone timetable planning app. The ambition is that it will be ready during 2026.
+- :eight_spoked_asterisk: Currently developing a standalone timetable planning app. The ambition is that it will be ready during 2026. [Try it out](https://happy-island-09315cf03.7.azurestaticapps.net/graphical-timetable).
 - :construction: Since 2025, developing a web based [train dispatch system](https://github.com/tellurianinteractive/Tellurian.Trains.Dispatch). Will be adatped to use data from the timetable planning app.
 - :white_check_mark: Since 2019, providing a cloud based fast clock as open source, try [the clock](https://fastclock.azurewebsites.net/).
 - :white_check_mark: Since 2022, there is also an app reading from the fastclock for controlling [analogue/FREMO RUT clocks](https://github.com/tellurianinteractive/Tellurian.Trains.ClockPulseService).
