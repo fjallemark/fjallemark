@@ -37,6 +37,7 @@ I have worked with software and databases for public transportation, so transpor
 - :white_check_mark: in 2026, developed a [signal box and interlocking system for stations](https://github.com/tellurianinteractive/Tellurian.Trains.YardControl.Application)
 - :white_check_mark: in 2026, developed a [wiFRED Server](https://github.com/tellurianinteractive/Tellurian.Trains.WiThrottle).
 #### Model railway libraries
+You find these libraries on [NuGet](https://www.nuget.org/packages?q=Tellurian).
 - :white_check_mark: In 2025, developed a [library for **LocoNet** and **XpressNet** commuication](https://github.com/tellurianinteractive/Tellurian.Train.Control).
 - :white_check_mark: Since 2023, developing a library for [reading XPLN .ODS files and validate consistency](https://github.com/tellurianinteractive/Tellurian.Trains.Schedule.Importers).
 
