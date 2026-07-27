@@ -25,22 +25,27 @@ I have worked with software and databases for public transportation, so transpor
 - Software for planning and controlling model railway trains at module meetings.
 - Programming using AI.
 
-### Current projects
+### Projects
 :white_check_mark: in production or deployed to [NuGet](https://www.nuget.org/packages?q=Tellurian), :eight_spoked_asterisk: priority project, :construction: under evaulation/redesign.
-- Since 2016, I have developing a [prototype for timetable planning](https://github.com/fjallemark/TimetablePlanningApp) that has been used for planning operations at several module meetings.
-- :white_check_mark: Since 2018, developing geospatial calculation library [Tellurian.Geospatial](https://github.com/tellurianinteractive/Tellurian.Geospatial).
-- :white_check_mark: Since 2019, developing a model railway fast clock as open source, see [Clock](https://fastclock.azurewebsites.net/) in Azure.
-- :white_check_mark: Since 2022, there is also a project for controlling [analogue/FREMO RUT clocks](https://github.com/tellurianinteractive/Tellurian.Trains.ClockPulseService).
-- :white_check_mark: Since 2020, developing a model railway module and meeting management system as open source, see [ModuleRegistry](https://moduleregistry.azurewebsites.net/).
-- :white_check_mark: Since 2021, developing an app to create and print loco- and wagon cards for model railway operation, see [Wagon Card App](https://wagoncardapp.azurewebsites.net/).
-- :white_check_mark: Since 2023, developing a library for [reading XPLN .ODS files and validate consistency](https://github.com/tellurianinteractive/Tellurian.Trains.Schedule.Importers).
-- :construction: Since 2024, developing a standalone timetable planning app. The ambition is that it will be ready during 2026.
-- :eight_spoked_asterisk: Since 2025, developing a web based [train dispatch system](https://github.com/tellurianinteractive/Tellurian.Trains.Dispatch). Planned release early 2026.
+#### Model railway apps
+- :eight_spoked_asterisk: Currently developing a standalone timetable planning app. The ambition is that it will be ready during 2026.
+- :construction: Since 2025, developing a web based [train dispatch system](https://github.com/tellurianinteractive/Tellurian.Trains.Dispatch).
+- :white_check_mark: Since 2019, providing a cloud based fast clock as open source, try [the clock](https://fastclock.azurewebsites.net/).
+- :white_check_mark: Since 2022, there is also an app reading from the fastclock for controlling [analogue/FREMO RUT clocks](https://github.com/tellurianinteractive/Tellurian.Trains.ClockPulseService).
+- :white_check_mark: Since 2020, providing a model railway module and meeting management system as open source, see [ModuleRegistry](https://moduleregistry.azurewebsites.net/).
+- :white_check_mark: Since 2021, providning an app to create and print loco- and wagon cards for model railway operation, see [Wagon Card App](https://wagoncardapp.azurewebsites.net/).
+
+#### Model railway libraries
 - :white_check_mark: In 2025, developed a [library for **LocoNet** and **XpressNet** commuication](https://github.com/tellurianinteractive/Tellurian.Train.Control).
-- :white_check_mark: in 2025, developed a [library for managing app translations in several ways](https://github.com/tellurianinteractive/Tellurian.Localization).
 - :white_check_mark: in 2026, developed a [signal box and interlocking system for stations](https://github.com/tellurianinteractive/Tellurian.Trains.YardControl.Application)
 - :white_check_mark: in 2026, developed a [wiFRED Server](https://github.com/tellurianinteractive/Tellurian.Trains.WiThrottle).
+- :white_check_mark: Since 2023, developing a library for [reading XPLN .ODS files and validate consistency](https://github.com/tellurianinteractive/Tellurian.Trains.Schedule.Importers).
 
+#### Other projects
+- :white_check_mark: Since 2018, developing geospatial calculation library [Tellurian.Geospatial](https://github.com/tellurianinteractive/Tellurian.Geospatial).
+- :white_check_mark: in 2025, developed a [library for managing app translations in several ways](https://github.com/tellurianinteractive/Tellurian.Localization).
+  :white_check_mark: in 2025, developed a [library for common utilities](https://github.com/tellurianinteractive/Tellurian.Utilities).
+  
 ### Interested in
 - Developing open source.
 - Learning and improving my development skills.
