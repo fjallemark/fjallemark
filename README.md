@@ -34,11 +34,10 @@ I have worked with software and databases for public transportation, so transpor
 - :white_check_mark: Since 2022, there is also an app reading from the fastclock for controlling [analogue/FREMO RUT clocks](https://github.com/tellurianinteractive/Tellurian.Trains.ClockPulseService).
 - :white_check_mark: Since 2020, providing a model railway module and meeting management system as open source, see [ModuleRegistry](https://moduleregistry.azurewebsites.net/).
 - :white_check_mark: Since 2021, providning an app to create and print loco- and wagon cards for model railway operation, see [Wagon Card App](https://wagoncardapp.azurewebsites.net/).
-
-#### Model railway libraries
-- :white_check_mark: In 2025, developed a [library for **LocoNet** and **XpressNet** commuication](https://github.com/tellurianinteractive/Tellurian.Train.Control).
 - :white_check_mark: in 2026, developed a [signal box and interlocking system for stations](https://github.com/tellurianinteractive/Tellurian.Trains.YardControl.Application)
 - :white_check_mark: in 2026, developed a [wiFRED Server](https://github.com/tellurianinteractive/Tellurian.Trains.WiThrottle).
+#### Model railway libraries
+- :white_check_mark: In 2025, developed a [library for **LocoNet** and **XpressNet** commuication](https://github.com/tellurianinteractive/Tellurian.Train.Control).
 - :white_check_mark: Since 2023, developing a library for [reading XPLN .ODS files and validate consistency](https://github.com/tellurianinteractive/Tellurian.Trains.Schedule.Importers).
 
 #### Other projects
