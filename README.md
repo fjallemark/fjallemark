@@ -42,9 +42,10 @@ You find these libraries on [NuGet](https://www.nuget.org/packages?q=Tellurian).
 - :white_check_mark: Since 2023, developing a library for [reading XPLN .ODS files and validate consistency](https://github.com/tellurianinteractive/Tellurian.Trains.Schedule.Importers).
 
 #### Other projects
+You find these libraries on [NuGet](https://www.nuget.org/packages?q=Tellurian).
 - :white_check_mark: Since 2018, developing geospatial calculation library [Tellurian.Geospatial](https://github.com/tellurianinteractive/Tellurian.Geospatial).
 - :white_check_mark: in 2025, developed a [library for managing app translations in several ways](https://github.com/tellurianinteractive/Tellurian.Localization).
-  :white_check_mark: in 2025, developed a [library for common utilities](https://github.com/tellurianinteractive/Tellurian.Utilities).
+- :white_check_mark: in 2025, developed a [library for common utilities](https://github.com/tellurianinteractive/Tellurian.Utilities).
   
 ### Interested in
 - Developing open source.
