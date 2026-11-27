@@ -8,9 +8,9 @@ I retired in 2018 and since then, I worked part time as a freelancing software c
 and otherwise focused on software for the module model railway community.**
 
 ### 50+ Years of Programming
-Starting out back in school 1973 using a smaller PDP/8 computerand TTY-terminal with punchtape, 
+Starting out back in school 1973 using a smaller PDP/8 computer and TTY-terminal with punchtape, 
 my first programs where train timetable simulation and a dating program.
-My proffessional coding started 1982 writing a timetable type setting program using a WANG computer and Basic, with transfer to the printing house.
+My professional coding started 1982 writing a timetable type setting program using a WANG computer and Basic, with transfer to the printing house.
 Later, I wrote more programs and databases for public transport in Pascal on Prime and VAX computers.
 From late 90's, I started with Microsoft Interdev, Visual Basic and SQL Server. A few years later it was .NET and Visual Studio, which it still is.
 I have worked with software and databases for public transportation, so transport operation i know.
@@ -26,14 +26,15 @@ I have worked with software and databases for public transportation, so transpor
 - Programming using AI.
 
 ### Projects
-:white_check_mark: in production or deployed to [NuGet](https://www.nuget.org/packages?q=Tellurian), :eight_spoked_asterisk: priority project, :construction: under evaulation/redesign.
+:white_check_mark: in production or deployed to [NuGet](https://www.nuget.org/packages?q=Tellurian), :eight_spoked_asterisk: priority project, :construction: under evaluation/redesign.
 #### Model railway apps
-- :eight_spoked_asterisk: Currently developing a standalone timetable planning app. The ambition is that it will be ready during 2026. [Try it out](https://happy-island-09315cf03.7.azurestaticapps.net/graphical-timetable).
-- :construction: Since 2025, developing a web based [train dispatch system](https://github.com/tellurianinteractive/Tellurian.Trains.Dispatch). Will be adatped to use data from the timetable planning app.
+- :construction: Module drawing app for end-profiles, modules, halls and hall plan layouts. Release plan December 2026, [Try it out](https://victorious-ocean-0a8bfd603.4.azurestaticapps.net/)
+- :white_check_mark: Released a standalone timetable planning app in October 2026, used to plan FREMO Värnamo Module Days. [Try it out](https://happy-island-09315cf03.7.azurestaticapps.net/graphical-timetable).
+- :construction: Since 2025, developing a web based [train dispatch system](https://github.com/tellurianinteractive/Tellurian.Trains.Dispatch). Is being adapted to use data from the timetable planning app. Planned release December 2026.
 - :white_check_mark: Since 2019, providing a cloud based fast clock as open source, try [the clock](https://fastclock.azurewebsites.net/).
-- :white_check_mark: Since 2022, there is also an app reading from the fastclock for controlling [analogue/FREMO RUT clocks](https://github.com/tellurianinteractive/Tellurian.Trains.ClockPulseService).
+- :white_check_mark: Since 2022, there is also an app reading from the **Fastclock** for integration of other clocks, including [analogue/FREMO RUT clocks](https://github.com/tellurianinteractive/Tellurian.Trains.ClockPulseService).
 - :white_check_mark: Since 2020, providing a model railway module and meeting management system as open source, see [ModuleRegistry](https://moduleregistry.azurewebsites.net/).
-- :white_check_mark: Since 2021, providning an app to create and print loco- and wagon cards for model railway operation, see [Wagon Card App](https://wagoncardapp.azurewebsites.net/).
+- :white_check_mark: Since 2021, providing an app to create and print loco- and wagon cards for model railway operation, see [Wagon Card App](https://wagoncardapp.azurewebsites.net/).
 - :white_check_mark: in 2026, developed a [signal box and interlocking system for stations](https://github.com/tellurianinteractive/Tellurian.Trains.YardControl.Application)
 - :white_check_mark: in 2026, developed a [wiFRED Server](https://github.com/tellurianinteractive/Tellurian.Trains.WiThrottle).
 #### Model railway libraries
