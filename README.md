@@ -31,7 +31,7 @@ If someone is new to a code base, AI can assist to understand what an app does, 
 
 What still matters today are:
 - **Knowing the application domain**: the things an app shall support and the requirements to fulfil.
-- **Knowing how to build a software systems**: Still with AI, this matters if you don’t want to end up in a “vibe-coded” mess that nobody understands.
+- **Knowing how to build a software systems**: Still with AI, this matters if you don’t want to end up in a “vibe-coded” mess that nobody understands and can monitor.
 -	**Working with open source**: All aspects of the apps are open source, and is on GitHub. This makes code transparent and it is easy for others to contribute.
 - **Working with continuous integration and deployment**: It should easy to releases. Publishing them is fully automatic, for the apps as well as for the program libraries they share. The web apps go straight to their websites.
 
