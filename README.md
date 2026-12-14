@@ -43,7 +43,7 @@ What still matters today are:
 - :construction: Since 2025, developing a web based [train dispatch system](https://github.com/tellurianinteractive/Tellurian.Trains.Dispatch). Is being adapted to use data from the timetable planning app. Planned release December 2026.
 - :white_check_mark: Since 2019, providing a cloud based fast clock as open source, try [the clock](https://fastclock.azurewebsites.net/).
 - :white_check_mark: Since 2022, there is also an app reading from the **Fastclock** for integration of other clocks, including [analogue/FREMO RUT clocks](https://github.com/tellurianinteractive/Tellurian.Trains.ClockPulseService).
-- :white_check_mark: Since 2020, providing a model railway module and meeting management system as open source, see [ModuleRegistry](https://moduleregistry.azurewebsites.net/).
+- :white_check_mark: Since 2020, providing a model railway module and meeting management system as open source, see [ModuleRegistry](https://moduleregistry.azurewebsites.net/). In 2026 saw the release of version 2.0, a big technical change that was an improvement for the future. 
 - :white_check_mark: Since 2021, providing an app to create and print loco- and wagon cards for model railway operation, see [Wagon Card App](https://wagoncardapp.azurewebsites.net/).
 - :white_check_mark: in 2026, developed a [signal box and interlocking system for stations](https://github.com/tellurianinteractive/Tellurian.Trains.YardControl.Application)
 - :white_check_mark: in 2026, developed a [wiFRED Server](https://github.com/tellurianinteractive/Tellurian.Trains.WiThrottle).
