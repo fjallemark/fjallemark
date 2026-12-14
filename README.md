@@ -25,6 +25,16 @@ I have worked with software and databases for public transportation, so transpor
 - Software for planning and controlling model railway trains at module meetings.
 - Programming using AI.
 
+### Only One Programmer?
+Isn’t that very dependent on one person? Yes, it was, before artificial intelligence (AI) came into the picture. I uses AI **Claude Code** in the programming.
+If someone is new to a code base, AI can assist to understand what an app does, how it is structured, and how to maintain and extend it. The threshold for taking part, or for taking over one day, is therefore much lower than before.
+
+What still matters today are:
+- **Knowing the application domain**: the things an app shall support and the requirements to fulfil.
+- **Knowing how to build a software systems**: Still with AI, this matters if you don’t want to end up in a “vibe-coded” mess that nobody understands.
+-	**Working with open source**: All aspects of the apps are open source, and is on GitHub. This makes code transparent and it is easy for others to contribute.
+- **Working with continuous integration and deployment**: It should easy to releases. Publishing them is fully automatic, for the apps as well as for the program libraries they share. The web apps go straight to their websites.
+
 ### Projects
 :white_check_mark: in production or deployed to [NuGet](https://www.nuget.org/packages?q=Tellurian), :eight_spoked_asterisk: priority project, :construction: under evaluation/redesign.
 #### Model railway apps
