@@ -1,5 +1,5 @@
 ## Stefan Fjällemark
-**Programming since 1973, the last 25 years in Microsoft environment. 
+**Programming since 1974, the last 25 years in Microsoft environment. 
 I develop software for customers and for my own pleasure.**
 
 **I have a background as professional software developer of applications and databases for the public transportation business, 
