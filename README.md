@@ -40,7 +40,7 @@ What still matters today are:
 #### Model railway apps
 - :construction: Module drawing app for end-profiles, modules, halls and hall plan layouts. Release plan December 2026, [Try it out](https://victorious-ocean-0a8bfd603.4.azurestaticapps.net/)
 - :white_check_mark: Released a standalone timetable planning app in October 2026, used to plan FREMO Värnamo Module Days. [Try it out](https://happy-island-09315cf03.7.azurestaticapps.net/graphical-timetable).
-- :white_check_mark: Since 2025, developing a web based [train dispatch system](https://github.com/tellurianinteractive/Tellurian.Trains.Dispatch). Is being adapted to use data from the timetable planning app. Released in December 2026.
+- :white_check_mark: Since 2025, developing a web based [train dispatch system](https://github.com/tellurianinteractive/Tellurian.Trains.Dispatch). Uses data from the timetable planning app. Released in December 2026.
 - :white_check_mark: Since 2019, providing a cloud based fast clock as open source, try [the clock](https://fastclock.azurewebsites.net/).
 - :white_check_mark: Since 2022, there is also an app reading from the **Fastclock** for integration of other clocks, including [analogue/FREMO RUT clocks](https://github.com/tellurianinteractive/Tellurian.Trains.ClockPulseService).
 - :white_check_mark: Since 2020, providing a model railway module and meeting management system as open source, see [ModuleRegistry](https://moduleregistry.azurewebsites.net/). In 2026 saw the release of version 2.0, a big technical change that was an improvement for the future. 
